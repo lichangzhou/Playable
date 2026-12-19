@@ -21,6 +21,7 @@
 > [官网反馈板](https://www.7359577.xyz/feedback/) 留一句「要测哪个 + 你的设备环境」，我私发给你。
 > 测试 QQ 群：**1127739303**（领取与交流）。发现问题直接 [提交 BUG](https://github.com/lichangzhou/Playable/issues/new)，每条都会回复。
 
+> 官网与英文站：[中文站](https://www.7359577.xyz/) · [English site](https://en.7359577.xyz:8444)
 ---
 
 **Playable** 是一个自研内核的跨平台媒体播放器。它不只播放本地文件 —— 它直接消费
