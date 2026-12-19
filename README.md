@@ -16,12 +16,10 @@
 
 </div>
 
-> **🟢 公测招募中。** EvoLink 与 Docker-Link 正在征集试用与 BUG 反馈（Playable 是播放端，串起整条链）。
-> **7 天专业版试用码**（激活后起算，每人一张）：在 [GitHub Issue](https://github.com/lichangzhou/Playable/issues/new) 或
-> [官网反馈板](https://www.7359577.xyz/feedback/) 留一句「要测哪个 + 你的设备环境」，我私发给你。
-> 测试 QQ 群：**1127739303**（领取与交流）。发现问题直接 [提交 BUG](https://github.com/lichangzhou/Playable/issues/new)，每条都会回复。
-
-> 官网与英文站：[中文站](https://www.7359577.xyz/) · [English site](https://en.7359577.xyz:8444)
+> **🟢 Beta testing is open.** EvoLink and Docker-Link are looking for testers and bug reports (Playable is the player that ties them together).
+> **7-day Pro trial key** (starts at activation, one per person): open a [GitHub Issue](https://github.com/lichangzhou/Playable/issues/new) and tell us your device environment — I'll send a key privately.
+> Found a bug? [Report it here](https://github.com/lichangzhou/Playable/issues/new) — every report gets a reply.
+> Full docs & screenshots: [English site](https://en.7359577.xyz:8444/playable.html) · [中文站](https://www.7359577.xyz/playable.html)
 ---
 
 **Playable** 是一个自研内核的跨平台媒体播放器。它不只播放本地文件 —— 它直接消费
